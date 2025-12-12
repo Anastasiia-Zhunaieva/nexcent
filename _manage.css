@@ -1,0 +1,66 @@
+.manage {
+    padding: 50px 0;
+}
+
+.manage h2 {
+    text-align: center;
+}
+
+.manage h4 {
+    color: black;
+}
+
+.manage__subtitle {
+    text-align: center;
+    line-height: 24px;
+    margin-bottom: 32px; 
+}
+
+.manage__cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    p {
+        color: black;
+    }
+}
+
+.manage__card {
+    max-width: 368px;
+    width: 368px;
+    border-radius: 8px;
+    box-shadow: 0 0 35px #5aa2f5;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    background: #5aa2f5;
+        h4 {
+            font-size: 20px;
+            line-height: 28px;
+            font-weight: 600;
+
+        }
+            p {
+                font-size: 14px;
+                line-height: 20px;
+            }
+}
+
+.manage___card-icon {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    background: #87CEEB;
+    border-radius: 10px 5px 18px 5px;
+    margin-left: 16px;
+    margin-top: 5px;
+    img {
+        position: absolute;
+        right: 17px;
+        bottom: 8px;
+    }
+}

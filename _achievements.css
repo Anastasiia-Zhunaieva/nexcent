@@ -1,0 +1,23 @@
+.achievements {
+    padding: 60px 0;
+    margin: 50px 0;
+    background-color: aliceblue;
+        border-radius: 15px;
+    p, h2, h3 {
+        color: black;
+    }
+    span {
+        color: rgb(0, 158, 0);
+    }
+}
+
+.achievements__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.achievements__content-group {
+    display: grid;
+    grid-template-columns: 270px 270px;
+}

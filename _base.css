@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+    color: #333;
+}
+
+body   {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color:#333;
+    line-height: 24px;
+    background: white;
+}
+
+.container {
+    width: 1152px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 64px;
+    line-height: 76px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 16px;
+    letter-spacing: 2px;
+    span {
+    color: #5aa2f5;
+    }
+}
+
+h2 {
+    font-size: 36px;
+    line-height: 44px;
+    font-weight: 600px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+button {
+    padding: 0;
+    background: none;
+    border: none;
+    Color: #333;
+}
+
+a {
+    color: #333;
+    text-decoration: none;
+}
+
+.button_light-sm
+{
+    font-family: "Inter", sans-serif;
+    background: #f5f7fa;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.button_primary-sm {
+    font-family: "Inter", sans-serif;
+    background: #5aa2f5;
+    padding: 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color: white
+}
+
+.button_primary-xl {
+    font-family: "Inter", sans-serif;
+    background: #5aa2f5;
+    padding: 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    color: white
+}
